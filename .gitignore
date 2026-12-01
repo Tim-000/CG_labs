@@ -1,0 +1,36 @@
+# CMake and Visual Studio build files
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+_deps/
+*.spv
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.lib
+*.a
+*.dll
+
+# IDE settings and app state
+.vs/
+.vscode/
+imgui.ini
+*.log
+
+# Local course material and reports
+/lab[1-4]/audit/
+/lab[1-4]/context/
+/lab[1-4]/docs/
+/lab[1-4]/materials/
+/lab[1-4]/output/
+/lab[1-4]/study/
+/lab[1-4]/AGENTS.md
+/lab[1-4]/LAB2_BASELINE.json
+*.docx
+*.pdf
+*.zip
